@@ -1,0 +1,11 @@
+
+> react-example@0.0.0 server
+> tsx server.ts
+
+
+  GaragePro API  →  http://localhost:3001
+
+  Demo credentials:
+    Workshop  →  workshop@citygarage.in  /  Workshop@123
+    Owner     →  owner@garagepro.in     /  Owner@123
+

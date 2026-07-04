@@ -1,0 +1,27 @@
+
+> react-example@0.0.0 server
+> tsx watch server.ts
+
+
+  GaragePro API  →  http://localhost:3001
+
+  Demo credentials:
+    Workshop  →  workshop@citygarage.in  /  Workshop@123
+    Owner     →  owner@garagepro.in     /  Owner@123
+
+11:09:33 PM [tsx] change in ./server.ts Restarting...
+c
+  GaragePro API  →  http://localhost:3001
+
+  Demo credentials:
+    Workshop  →  workshop@citygarage.in  /  Workshop@123
+    Owner     →  owner@garagepro.in     /  Owner@123
+
+11:10:30 PM [tsx] change in ./server.ts Restarting...
+c
+  GaragePro API  →  http://localhost:3001
+
+  Demo credentials:
+    Workshop  →  workshop@citygarage.in  /  Workshop@123
+    Owner     →  owner@garagepro.in     /  Owner@123
+
